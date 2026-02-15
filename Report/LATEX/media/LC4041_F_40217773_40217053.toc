@@ -1,0 +1,32 @@
+\contentsline {section}{\numberline {1}مقدمه}{3}{section.1}% 
+\contentsline {section}{\numberline {2}استخراج مدل ریاضی سیستم (Plant Modeling)}{3}{section.2}% 
+\contentsline {section}{\numberline {3}خطی‌سازی (Linearization)}{3}{section.3}% 
+\contentsline {section}{\numberline {4}استخراج تابع تبدیل}{4}{section.4}% 
+\contentsline {section}{\numberline {5}تحلیل حلقه باز سیستم (Open Loop Analysis)}{5}{section.5}% 
+\contentsline {subsection}{\numberline {5.1}پاسخ زمانی (Step Response)}{5}{subsection.5.1}% 
+\contentsline {subsection}{\numberline {5.2}رسم پاسخ‌های استاندارد}{6}{subsection.5.2}% 
+\contentsline {subsection}{\numberline {5.3}ساختارسیستم}{6}{subsection.5.3}% 
+\contentsline {section}{\numberline {6}تحلیل پایداری و رفتار غیرخطی}{7}{section.6}% 
+\contentsline {subsection}{\numberline {6.1}پایداری BIBO (Bounded-Input Bounded-Output)}{7}{subsection.6.1}% 
+\contentsline {subsection}{\numberline {6.2}معیار پایداری راث-هرویتز (Routh-Hurwitz Criterion)}{7}{subsection.6.2}% 
+\contentsline {subsection}{\numberline {6.3}ترسیم و تحلیل محل قطب‌ها و صفرها (Pole-Zero Map)}{8}{subsection.6.3}% 
+\contentsline {subsection}{\numberline {6.4}تحلیل غیرخطی و شرایط منجر به ناپایداری}{8}{subsection.6.4}% 
+\contentsline {section}{\numberline {7}تحلیل در حوزه فرکانس}{8}{section.7}% 
+\contentsline {subsection}{\numberline {7.1}تحلیل پاسخ فرکانسی و حاشیه پایداری با استفاده از نمودار Bode}{8}{subsection.7.1}% 
+\contentsline {subsection}{\numberline {7.2}بررسی پایداری سیستم با استفاده از معیار Nyquist}{9}{subsection.7.2}% 
+\contentsline {section}{\numberline {8}طراحی جبران‌ساز و تنظیم پاسخ نوسانی}{10}{section.8}% 
+\contentsline {subsection}{\numberline {8.1}طراحی و بررسی کنترل‌کننده P}{10}{subsection.8.1}% 
+\contentsline {subsection}{\numberline {8.2}طراحی و تحلیل کنترل‌کننده PI}{10}{subsection.8.2}% 
+\contentsline {subsection}{\numberline {8.3}طراحی و بررسی کنترل‌کننده PD}{13}{subsection.8.3}% 
+\contentsline {subsection}{\numberline {8.4}طراحی و تحلیل کنترل‌کننده PID}{13}{subsection.8.4}% 
+\contentsline {subsection}{\numberline {8.5}محدودیت فیزیکی شیر و اثر اشباع عملگر}{15}{subsection.8.5}% 
+\contentsline {section}{\numberline {9}تحلیل اثر نویز و اغتشاش}{16}{section.9}% 
+\contentsline {subsection}{\numberline {9.1}شبیه‌سازی اغتشاش پله و پالس}{16}{subsection.9.1}% 
+\contentsline {subsection}{\numberline {9.2}پیشنهادات و راهکارهایی برای کاهش اثر اغتشاش بر سیستم}{17}{subsection.9.2}% 
+\contentsline {section}{\numberline {10}بررسی ثابت زمانی و پیشنهادات نهایی}{18}{section.10}% 
+\contentsline {subsection}{\numberline {10.1}تحلیل اثر سنسورهای کُند و نقش جبران‌ساز پیش‌فاز در بازیابی پایداری}{18}{subsection.10.1}% 
+\contentsline {subsection}{\numberline {10.2}مدیریت تأخیر خالص در سیستم‌های هیدرولیکی با استفاده از پیش‌بین اسمیت}{18}{subsection.10.2}% 
+\contentsline {subsection}{\numberline {10.3}چالش عدم قطعیت و الزامات طراحی مقاوم در سیستم‌های صنعتی تانکر}{18}{subsection.10.3}% 
+\contentsline {subsection}{\numberline {10.4}فیلتر کالمن؛ راهکار نهایی برای تخمین دقیق در محیط‌های نویزی و کُند}{19}{subsection.10.4}% 
+\contentsline {section}{\numberline {11}نتیجه‌گیری}{19}{section.11}% 
+\contentsline {section}{\numberline {12}منابع (References)}{19}{section.12}% 
